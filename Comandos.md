@@ -1,5 +1,15 @@
-Welcome to the ls2017 wiki!
 
+ - vim <nome_do_arquivo>
+ - 
+
+
+
+
+
+
+
+
+### Atividade Supevisionada 1.
   I. Lê o conteúdo do arquivo de histórico e os usa como a história atual.
 
  II. comando _man_
