@@ -1,6 +1,6 @@
 
  - vim <nome_do_arquivo>
- - 
+ - find *.java
 
 
 
