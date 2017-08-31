@@ -69,5 +69,5 @@
  Meros GUI (Interface gráfica) usada para gerenciamento da plataforma (Docker) escolhida no projeto , com ele poderiamos ser capaz de obter  todas as informações sobre seus hosts, contêineres e imagens do docker diretamente no browser, também monitora eventos, CPU, memória, rede e bloqueia estatísticas de E/S em tempo real. O treinamento da equipe se necessário seria fácil  por não ser uma ferramenta de grande complexidade.
 
 
-Atividades supervisionadas (1 hora):
+**Atividades supervisionadas (1 hora):**
 As novas ferramentas apresentadas são de grande interesse por proporcionar conhecimentos sobre várias áreas em que elas são atendidas, uma melhor qualificação profissional que ajuda a obter inovações tecnológicas. Com isso para um projeto de software um bom conhecimento em cada uma das ferramentas seria de grande ajuda para se tomar decisões e garantir que seja um projeto de qualidade, que utiliza as melhores ferramentas possíveis.
