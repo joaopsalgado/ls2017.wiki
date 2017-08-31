@@ -1,8 +1,11 @@
 Aula 5: 30/08/2017
 
 (a) 275 produtos/serviços
+
 (b) 13 produtos/serviços
+
 (c) Fission - framework para serveless funcional em Kubernetes que seria uma ferramenta de automatização para gerenciar aplicativos em Containers , criada pelo Google.
+
     Clair - ferramenta de verificação de container. Ele realiza uma simples varredura no Containers e compara a sua busca com uma lista branca.
 
     VmWare - O VMware seria  um hypervisor bare-metal gratuito que cria a  virtualização de alguns servidores para que você possa utilizar seus aplicativos utilizando menos hardware.
