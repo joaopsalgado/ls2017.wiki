@@ -56,8 +56,15 @@ Aula 5: 30/08/2017
 ## CI/CD Security
 
 # Public Cloud
+
+
+ Para um projeto de desenvolvimento de software para o serviços da prefeitura em que teria como principal função de agendar consultas em qualquer departamento da prefeitura, a Public Cloud escolhida seria a Oracle Cloud pois possui menor custo inicial ,seus custos vão para o próprio fornecedor do ERP e não da empresa que utiliza o sistema. Menor custo de Updgrade ,pois se realizar atualizações constantes o custo fica caro e alto. Facilidade de Implementação sendo que normalmente, a implementação do Cloud ERP causa pouca interferência nos processos de negócios das empresas. Ganho de escala pois no aumento de demanda  basta adquirindo extensões e pacotes de funcionalidades que irão atender às novas necessidades. Dados sob Demanda em que os usuários podem ter acesso aos dados a partir de múltiplas localidades.
+
 # Plataforms
+
+ Docker seria a plataforma escolhida, tendo suas vantagens de ambientes parecidos em que su imagem Docker, ela pode ser instanciada como container em qualquer ambiente que desejar. Aplicação com pacote completo para que utilizando as imagens Docker é possível empacotar toda sua aplicação e suas dependências. Padronização e replicação basta que as imagens sigam as melhores práticas de construção para que seja viável escalar a estrutura rapidamente. Suporte assim como hoje é possível acessar o github ou gitlab a procura de exemplos de código.
+
 # Observability & Analysis
 
-
+ Meros GUI (Interface gráfica) usada para gerenciamento da plataforma (Docker) escolhida no projeto , com ele poderiamos ser capaz de obter  todas as informações sobre seus hosts, contêineres e imagens do docker diretamente no browser, também monitora eventos, CPU, memória, rede e bloqueia estatísticas de E/S em tempo real. O treinamento da equipe se necessário seria fácil  por não ser uma ferramenta de grande complexidade.
 
