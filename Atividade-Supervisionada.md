@@ -28,10 +28,33 @@ Aula 5: 30/08/2017
 
    Sonatype - Ferramenta de automação para DevOps, que possui o codigo aberto.
 
-##  App Definition & Development
+## App Definition & Development
+
+# DataBase & DataWarehouse
+# Streamimg
+# SCM
+# Registry Services
+# Application Defition
+
 ##  Orchestration & Management
+
+# Scheduling & Orchestration
+# Coodination & Service Discovery
+# Service Management
+
 ##  RunTime
+
+# Cloud-Native Storage
+# Container Runtime
+# Cloud-Native Network
+
 ##  Provisioning 
+
+# Bare Metal
+# Infr. Automation
+# CI/CD
+# CI/CD Security
+
 ##  Public Cloud
 ##  Plataforms
 ##  Observability & Analysis
