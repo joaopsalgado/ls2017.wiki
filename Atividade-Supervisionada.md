@@ -70,4 +70,6 @@
 
 
 **Atividades supervisionadas (1 hora):**
+
+
 As novas ferramentas apresentadas são de grande interesse por proporcionar conhecimentos sobre várias áreas em que elas são atendidas, uma melhor qualificação profissional que ajuda a obter inovações tecnológicas. Com isso para um projeto de software um bom conhecimento em cada uma das ferramentas seria de grande ajuda para se tomar decisões e garantir que seja um projeto de qualidade, que utiliza as melhores ferramentas possíveis.
