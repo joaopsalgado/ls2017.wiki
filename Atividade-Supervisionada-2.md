@@ -42,3 +42,6 @@ Consul - É uma ferramenta para descobrir e configurar serviços em sua infra-es
 
 
 Vavr - O Vavr core é uma biblioteca funcional para Java 8+. Isso faz com que a quantidade de código seja reduzida e aumentada a robustez. O Vavr fornece coleções imutáveis ​​e estruturas de controle necessárias para operar com esses valores imutáveis.
+
+
+Moby - Moby é uma estrutura aberta criada pela Docker para montar sistemas de contêiner especializados. Ele fornece dezenas de componentes padrão e uma estrutura para montá-los em plataformas personalizadas, seu núcleo fornece ferramentas e componentes que facilitam a utilização. Indicado para pessoas que queiram modificar a insfra estrutura do Docker, engenheiros de sistemas criando um sistema de contêineres, fornecedores de infra-estrutura que procuram adaptar sistemas de contêineres existentes ao seu ambiente.
