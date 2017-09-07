@@ -1,6 +1,6 @@
 **Aula 6: 06/09/2017**
 
-**A)**114 Tecnologias.
+**A)** 114 Tecnologias.
 
 **B)**
 
