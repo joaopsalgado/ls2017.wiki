@@ -9,3 +9,4 @@
 
 ## Avro
 ### Apache Avro se trata de uma estrutura de serialização de dados de linguagem neutra, ela lida com formatos de dados que podem ser processados ​​por vários idiomas. Avro usa o formato JSON para declarar as estruturas de dados. Atualmente, ele suporta linguagens como Java, C, C ++, C #, Python e Ruby. Ele trabalha quando mensagens nao-estruturadas são escritas sem sobrecarga o que resulta em uma codificação de menor tamanho de uso e processamento de dados mais rápidos.
+(http://www.w3ii.com/pt/avro/avro_overview.html)
