@@ -5,3 +5,5 @@ a) **Checkstyle** - É uma ferramenta de desenvolvimento para programadores escr
 **SpotBugs** - É um programa que procura erros no código através da análise estática e pode analisar programas compilados para qualquer versão do Java, de 1.0 a 1.9. Ele possui integraçao com o Maven, Gradle, Eclipse e Ant. O Spotbbugs possui plugins que adiciona novos conectores e ainda tem a verificação para mais de 400 tipos de erros.
 
 **SecurityBugs** - Plugin de verificação de erros de código, ele consegue estabelecer segurança de aplicações Web Java. Pode detectar 121 tipos de vulnerabilidades diferentes com mais de 785 assinaturas API únicas. Realiza a cobertura em frameworks populares, incluindo Spring-MVC, Struts, Tapestry e outros.
+
+b) FindBugs
