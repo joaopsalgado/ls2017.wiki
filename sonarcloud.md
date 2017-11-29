@@ -20,3 +20,5 @@ O na classe  src/main/java/org/sonar/java/bytecode/se/CheckerDispatcher.java e a
 
 6. Qual a classe testada que possui o maior percentual de cobertura mas que é menor que 100%?
 R= A classe BaseTreeVisitor que tem 99.5% de cobertura do seu código.
+
+
